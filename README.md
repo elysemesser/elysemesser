@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-    <img src="assets/header-light.svg" width="100%" alt="Elyse Messer — Senior Engineer at Elcano. Solutions engineer, connector queen, front-end and design at heart." />
+    <img src="assets/header-light.svg" width="100%" alt="Elyse Messer — Principal Solutions Engineer at Elcano. Connector queen, front-end and design at heart." />
   </picture>
 </p>
 
@@ -14,7 +14,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg" />
-    <img src="assets/terminal-light.svg" width="100%" alt="Terminal: whoami — Elyse Messer, senior engineer and solutions engineer; connector queen; front-end and design at heart. Now: Manifest, an AI deal platform I designed and built end to end; MCP servers that let agents work safely on 9 SSPs; agent approval UX in Fleet and LLM classification in Lens." />
+    <img src="assets/terminal-light.svg" width="100%" alt="Terminal: whoami — Elyse Messer, principal solutions engineer; connector queen; front-end and design at heart. Now: Manifest, an AI deal platform I designed and built end to end; MCP servers that let agents work safely on 9 SSPs; agent approval UX in Fleet and LLM classification in Lens." />
   </picture>
 </p>
 
@@ -23,7 +23,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg" />
-  <img src="assets/about-light.svg" width="100%" alt="About me. Motto: complex ≠ complicated. I came to code from marketing and design, and became a front-end developer in 2017, obsessing over pixels, accessibility and the feel of a well-made interface. That obsession moved up the stack. First I built UIs that make dense data usable. Now I build AI agents that do the dense work themselves, and the interfaces that make people trust them. I'm a Senior Engineer at Elcano and the creator and architect of Manifest, an AI deal platform that turns a plain-English brief into live programmatic ad deals. I also build the agent approval experience in Fleet and the LLM classification pipeline in Lens. Around the team I'm the connector queen: I build the MCP servers that let our agents work safely across 9 SSPs." />
+  <img src="assets/about-light.svg" width="100%" alt="About me. Motto: complex ≠ complicated. I came to code from marketing and design, and became a front-end developer in 2017, obsessing over pixels, accessibility and the feel of a well-made interface. That obsession moved up the stack. First I built UIs that make dense data usable. Now I build AI agents that do the dense work themselves, and the interfaces that make people trust them. I'm a Principal Solutions Engineer at Elcano and the creator and architect of Manifest, an AI deal platform that turns a plain-English brief into live programmatic ad deals. I also build the agent approval experience in Fleet and the LLM classification pipeline in Lens. Around the team I'm the connector queen: I build the MCP servers that let our agents work safely across 9 SSPs." />
 </picture>
 </p>
 
@@ -32,11 +32,11 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
-  <img src="assets/stats-light.svg" width="100%" alt="2026 in numbers: 1,500+ pull requests merged, 5,000+ commits, 9 SSPs connected through MCP servers, 20 repositories shipped to." />
+  <img src="assets/stats-light.svg" width="100%" alt="2026 in numbers: 2,100+ pull requests merged, 6,000+ commits, 9 SSPs connected through MCP servers, 30+ repositories shipped to." />
 </picture>
 </p>
 
-<p><sub>Counted from git history across public and private repositories, including a retired one that GitHub no longer shows on my graph.</sub></p>
+<p><sub>Counted from git history across public and private repositories, including retired ones that GitHub no longer shows on my graph.</sub></p>
 
 ## 🧭 What I'm building
 
@@ -61,7 +61,7 @@
     <td width="50%" valign="top">
       <h3>⚓ Manifest</h3>
       <p><code>creator</code> · <code>architect &amp; engineer</code> · private</p>
-      <p><b>An AI deal platform for programmatic advertising.</b> I designed and built it end to end, starting in April 2026, with <b>1,100+ commits</b> so far. It takes a deal from a plain-English brief all the way to live: audit → agent plan → human approval → booking → read-back verification → deal sheets. It also has a chat that can book and edit deals, and deep audits that catch drift.</p>
+      <p><b>An AI deal platform for programmatic advertising.</b> I designed and built it end to end, starting in April 2026, with <b>1,500+ commits</b> so far. It takes a deal from a plain-English brief all the way to live: audit → agent plan → human approval → booking → read-back verification → deal sheets. It also has a chat that can book and edit deals, and deep audits that catch drift.</p>
       <p>Underneath are the MCP servers I built for <b>9 SSPs</b>, with full create and update on each.</p>
     </td>
     <td width="50%" valign="top">
@@ -106,7 +106,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/voyage-dark.svg" />
-  <img src="assets/voyage-light.svg" width="100%" alt="The voyage so far: 2014, RedCurrent, first lines of code (Java, MongoDB, analytics); 2017, LevelEleven, front-end developer, UI/UX (React, Redux, Salesforce); 2019, Rightpoint, senior front-end developer; 2024, Elcano, AI engineer; 2026, senior engineer building Manifest, MCP servers and agent UX." />
+  <img src="assets/voyage-light.svg" width="100%" alt="The voyage so far: 2014, RedCurrent, first lines of code (Java, MongoDB, analytics); 2017, LevelEleven, front-end developer, UI/UX (React, Redux, Salesforce); 2019, Rightpoint, senior front-end developer; 2025, Elcano, senior engineer; 2026, principal solutions engineer building Manifest, MCP servers and agent UX." />
 </picture>
 </p>
 
@@ -115,7 +115,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg" />
-  <img src="assets/experience-light.svg" width="100%" alt="Experience. 2024 to now: Elcano, Senior and Solutions Engineer, previously AI Engineer — designed and built Manifest end to end, taking a plain-English brief to live deals on 9 SSPs; MCP servers that let agents work safely on every SSP; agent approval UX in Fleet and the model fallback chain in Lens; created Flag, the company design system. 2019 to 2024: Rightpoint, Senior Front-end Developer — secure React Native app for a government client; e-commerce design system in Next.js, TypeScript, AEM and MUI; immersive 3D world in React and Pano2VR driven by Contentful; SharePoint UIs and design systems; styles engineer on Unqork. 2017 to 2019: LevelEleven, Front-end Developer, UI/UX — Salesforce front ends in React, Redux and Apex; AppExchange releases and customer demos; QA, hiring and training. 2017 to 2019: Bread Factory Studios, Front-end Developer — client-facing scoping, personas and wireframes; React and Gatsby front ends. 2014 to 2017: RedCurrent, Content Manager, where I started coding — an events app covering 5 US cities; Java scrapers filling its MongoDB events database; content tooling; analytics, social and interns. 2014 to 2015: Offline Publishing, Marketing and Design Coordinator — a digital magazine that reached number 4 in the iOS Newsstand. Education: Grand Circus bootcamp, 2017; B.S. Marketing, Oakland University, 2014." />
+  <img src="assets/experience-light.svg" width="100%" alt="Experience. 2025 to now: Elcano, Principal Solutions Engineer, previously Senior Engineer — designed and built Manifest end to end, taking a plain-English brief to live deals on 9 SSPs; MCP servers that let agents work safely on every SSP; agent approval UX in Fleet and the model fallback chain in Lens; created Flag, the company design system. 2019 to 2025: Rightpoint, Senior Front-end Developer — secure React Native app for a government client; e-commerce design system in Next.js, TypeScript, AEM and MUI; immersive 3D world in React and Pano2VR driven by Contentful; SharePoint UIs and design systems; styles engineer on Unqork. 2017 to 2019: LevelEleven, Front-end Developer, UI/UX — Salesforce front ends in React, Redux and Apex; AppExchange releases and customer demos; QA, hiring and training. 2017 to 2019: Bread Factory Studios, Front-end Developer — client-facing scoping, personas and wireframes; React and Gatsby front ends. 2014 to 2017: RedCurrent, Content Manager, where I started coding — an events app covering 5 US cities; Java scrapers filling its MongoDB events database; content tooling; analytics, social and interns. 2014 to 2015: Offline Publishing, Marketing and Design Coordinator — a digital magazine that reached number 4 in the iOS Newsstand. Education: Grand Circus bootcamp, 2017; B.S. Marketing, Oakland University, 2014." />
 </picture>
 </p>
 
