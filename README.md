@@ -96,7 +96,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
-  <img src="assets/stack-light.svg" width="100%" alt="Tech stack. AI and agents: Model Context Protocol, tool calling, agentic workflows, multi-model routing, OpenRouter, Claude Code, protocol design. Ad tech: Index Exchange, Magnite, PubMatic, OpenX, Xandr, TripleLift, Nexxen, Equativ, Media.net, Adverity. Back end: Go, chi, Python, httpx, pytest, PostgreSQL, REST and OAuth APIs. Shipping: Docker, Linux, cloud infrastructure, CI/CD, GitHub Actions, Git, browser automation. Front end: React, TypeScript, Next.js, React Native, GraphQL, Storybook, design tokens, WCAG AA." />
+  <img src="assets/stack-light.svg" width="100%" alt="Tech stack. AI and agents: Model Context Protocol, tool calling, agentic workflows, multi-model routing, OpenRouter, Claude Code, protocol design. Ad tech: SSPs, DSPs, curation, publishers, buyers, programmatic deals, private marketplaces, audience targeting, CTV, reporting. Back end: Go, chi, Python, httpx, pytest, PostgreSQL, REST and OAuth APIs. Shipping: Docker, Linux, cloud infrastructure, CI/CD, GitHub Actions, Git, browser automation. Front end: React, TypeScript, Next.js, React Native, GraphQL, Storybook, design tokens, WCAG AA." />
 </picture>
 </p>
 
