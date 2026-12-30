@@ -32,7 +32,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
-  <img src="assets/stats-light.svg" width="100%" alt="2026 in numbers: 2,100+ pull requests merged, 6,000+ commits, 30+ repositories shipped to." />
+  <img src="assets/stats-light.svg" width="100%" alt="2026 in numbers: 2,100+ pull requests merged, 6,000+ commits, 30+ repositories shipped to in 2026." />
 </picture>
 </p>
 
@@ -52,6 +52,8 @@
 - 🪪 **Human-in-the-loop agents in Fleet.** Agents stop for approval before anything that matters, failed calls can be retried, and the agent picks up where it left off once you approve.
 - 🧩 **Self-serve tools.** Internal tools the whole team can edit, and capability docs generated from code so they can't drift from what the system does.
 - 🔎 **LLM classification in Lens.** Websites, apps and CTV channels sorted into quality tiers, with a cross-provider model fallback chain that retries instead of guessing.
+- 🛟 **Production support.** Monitoring, releases and incident response for every tool we run.
+- 🤝 **Client onboarding.** New clients set up with their own workflows, integrations and reporting.
 
 ## 🛠️ Selected work
 
@@ -66,7 +68,7 @@
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/ElcanoTek/fleet">Fleet</a></h3>
       <p><code>contributor</code> · open source</p>
-      <p>A general-purpose agent fleet you run yourself: any model, in a sandbox, on a budget. I built its <b>approval experience</b>, the part that keeps a person in charge when an agent wants to do something that matters.</p>
+      <p>A general-purpose agent fleet you run yourself: any model, in a sandbox, on a budget. I built its <b>approval experience</b>, the part that keeps a person in charge when an agent wants to do something that matters, and I work across the rest of it: scheduled patrols, long-running chats, multi-account connectors and deployment.</p>
     </td>
   </tr>
   <tr>
@@ -105,7 +107,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/voyage-dark.svg" />
-  <img src="assets/voyage-light.svg" width="100%" alt="The voyage so far: 2014, RedCurrent, first lines of code (Java, MongoDB, analytics); 2017, LevelEleven, front-end developer, UI/UX (React, Redux, Salesforce); 2019, Rightpoint, senior front-end developer; 2025, Elcano, senior engineer; 2026, principal solutions engineer building Manifest, MCP servers and AI agents." />
+  <img src="assets/voyage-light.svg" width="100%" alt="The voyage so far: 2014, RedCurrent, first lines of code (Java, MongoDB, analytics); 2017, LevelEleven, front-end developer, UI/UX (React, Redux, Salesforce); 2019, Rightpoint, senior front-end developer; 2025, Elcano, senior engineer; 2026, principal solutions engineer (AI agents, integrations, platforms)." />
 </picture>
 </p>
 
@@ -114,7 +116,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg" />
-  <img src="assets/experience-light.svg" width="100%" alt="Experience. 2025 to now: Elcano, Principal Solutions Engineer — designed and built Manifest end to end, taking a plain-English brief to live deals; MCP servers that let agents work safely on every SSP; human approval for agents in Fleet and model fallbacks in Lens; created Flag, the company design system. 2019 to 2025: Rightpoint, Senior Front-end Developer — secure React Native app for a government client; e-commerce design system in Next.js, TypeScript, AEM and MUI; immersive 3D world in React and Pano2VR driven by Contentful; SharePoint UIs and design systems; styles engineer on Unqork. 2017 to 2019: LevelEleven, Front-end Developer, UI/UX — Salesforce front ends in React, Redux and Apex; AppExchange releases and customer demos; QA, hiring and training. 2017 to 2019: Bread Factory Studios, Front-end Developer — client-facing scoping, personas and wireframes; React and Gatsby front ends. 2014 to 2017: RedCurrent, Content Manager, where I started coding — an events app covering 5 US cities; Java scrapers filling its MongoDB events database; content tooling; analytics, social and interns. 2014 to 2015: Offline Publishing, Marketing and Design Coordinator — a digital magazine that reached number 4 in the iOS Newsstand. Education: Grand Circus bootcamp, 2017; B.S. Marketing, Oakland University, 2014." />
+  <img src="assets/experience-light.svg" width="100%" alt="Experience. 2025 to now: Elcano, Principal Solutions Engineer — designed and built Manifest end to end, taking a plain-English brief to live deals; MCP servers that let agents work safely on every SSP; human approval for agents in Fleet and model fallbacks in Lens; production support for every tool, and client onboarding. 2019 to 2025: Rightpoint, Senior Front-end Developer — secure React Native app for a government client; e-commerce design system in Next.js, TypeScript, AEM and MUI; immersive 3D world in React and Pano2VR driven by Contentful; SharePoint UIs and design systems; styles engineer on Unqork. 2017 to 2019: LevelEleven, Front-end Developer, UI/UX — Salesforce front ends in React, Redux and Apex; AppExchange releases and customer demos; QA, hiring and training. 2017 to 2019: Bread Factory Studios, Front-end Developer — client-facing scoping, personas and wireframes; React and Gatsby front ends. 2014 to 2017: RedCurrent, Content Manager, where I started coding — an events app covering 5 US cities; Java scrapers filling its MongoDB events database; content tooling; analytics, social and interns. 2014 to 2015: Offline Publishing, Marketing and Design Coordinator — a digital magazine that reached number 4 in the iOS Newsstand. Education: Grand Circus bootcamp, 2017; B.S. Marketing, Oakland University, 2014." />
 </picture>
 </p>
 
